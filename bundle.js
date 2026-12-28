@@ -34,7 +34,7 @@ const portfolioData = {
       { label: "Years Experience", value: "8+", detail: "2016 – 2026 Enterprise Android" },
       { label: "Top Banking Clients", value: "10+", detail: "HDFC, IndusInd, IDBI, Kotak, Bajaj & ICICI" },
       { label: "Career Roles", value: "3", detail: "Snapwork, RSalesArm & Clear Secured" },
-      { label: "Technical Skills", value: "28", detail: "Android, Security, VAPT, SDKs & AI Tools" }
+      { label: "Technical Skills", value: "27", detail: "Android, Security, VAPT, SDKs & AI Tools" }
     ],
     social: [
       { name: "Email", url: "mailto:anil.rjx8@gmail.com", icon: "email", text: "anil.rjx8@gmail.com" },
@@ -50,9 +50,9 @@ const portfolioData = {
       location: "Chembur, Mumbai",
       url: "https://www.snapwork.com/home",
       startDate: "2021-04",
-      endDate: "",
-      period: "Apr 2021 – Present",
-      isCurrent: true,
+      endDate: "2026-08",
+      period: "Apr 2021 – Aug 2026",
+      isCurrent: false,
       summary: "Strategic Lead Android Engineer driving high-stakes banking applications for India's leading financial institutions, including HDFC, IDBI, IndusInd, and Kotak Mahindra.",
       highlights: [
         "Led technical decision-making and designed secure architectures for enterprise mobile applications.",
@@ -108,9 +108,9 @@ const portfolioData = {
       description: "HDFC Smart Account Opening : (Bank Employee Only)",
       tagline: "HDFC Smart Account Opening : (Bank Employee Only)",
       startDate: "2023-04",
-      endDate: "",
-      period: "Apr 2023 – Present",
-      isCurrent: true,
+      endDate: "2026-08",
+      period: "Apr 2023 – Aug 2026",
+      isCurrent: false,
       metrics: "Bank Employee Only",
       category: "Banking Core",
       color: "#004c8f",
@@ -135,9 +135,9 @@ const portfolioData = {
       tagline: "IDBI Bank GO Mobile+ : (1Cr+ Downloads)",
       url: "https://play.google.com/store/apps/details?id=com.snapwork.IDBI",
       startDate: "2023-04",
-      endDate: "",
-      period: "Apr 2023 – Present",
-      isCurrent: true,
+      endDate: "2026-08",
+      period: "Apr 2023 – Aug 2026",
+      isCurrent: false,
       metrics: "1Cr+ Downloads",
       category: "Retail Banking",
       color: "#007749",
@@ -186,9 +186,9 @@ const portfolioData = {
       tagline: "Bajaj Housing Finance : (1L+ Downloads)",
       url: "https://play.google.com/store/apps/details?id=com.bhfl",
       startDate: "2023-04",
-      endDate: "",
-      period: "Apr 2023 – Present",
-      isCurrent: true,
+      endDate: "2026-08",
+      period: "Apr 2023 – Aug 2026",
+      isCurrent: false,
       metrics: "1L+ Downloads",
       category: "Fintech & Housing",
       color: "#004b87",
@@ -256,9 +256,9 @@ const portfolioData = {
       tagline: "Toyota Finance : (10K+ Downloads)",
       url: "https://play.google.com/store/apps/details?id=com.toyotafinance.projectvikram",
       startDate: "2025-01",
-      endDate: "",
-      period: "Jan 2025 – Present",
-      isCurrent: true,
+      endDate: "2026-08",
+      period: "Jan 2025 – Aug 2026",
+      isCurrent: false,
       metrics: "10K+ Downloads",
       category: "Auto Finance & Mobility",
       color: "#d71920",
@@ -294,36 +294,35 @@ const portfolioData = {
     }
   ],
 
-  // 28 Genuine Keywords from User Resume
+  // 27 Genuine Keywords from User Resume
   skillKeywords: [
     "Kotlin",
     "Java",
+    "Jetpack Compose",
+    "Coroutines",
+    "Concurrency",
+    "Animation",
+    "Camera",
+    "Biometric",
+    "Deep link",
+    "Clean Architecture",
+    "MVVM",
+    "Multi-module architecture",
+    "SOLID",
     "Security",
     "VAPT remediation",
     "Play Integrity",
     "Cryptography",
-    "MVVM",
-    "Clean Architecture",
-    "SOLID",
-    "Jetpack Compose",
-    "Coroutines",
-    "Concurrency",
+    "SDK integration",
+    "Hardware integration",
+    "Cordova plugins",
     "Firebase",
     "Gradle",
     "Git",
-    "Multi-module architecture",
-    "SDK integration",
-    "SDK",
-    "Deep link",
-    "Biometric",
-    "Camera",
-    "Hardware integration",
     "SonarQube",
-    "Cordova",
-    "Cordova plugins",
-    "Animation",
-    "Prompt engineering",
-    "AI tools"
+    "Agile",
+    "AI tools",
+    "Spec-driven development"
   ],
 
   skillCategories: [
@@ -340,12 +339,12 @@ const portfolioData = {
     {
       category: "SDKs, Hardware & Hybrid",
       icon: "cpu",
-      skills: ["SDK integration", "SDK", "Cordova", "Cordova plugins", "Biometric", "Camera", "Hardware integration", "Deep link"]
+      skills: ["SDK integration", "Cordova plugins", "Biometric", "Camera", "Hardware integration", "Deep link"]
     },
     {
       category: "Tooling & AI Workflows",
       icon: "zap",
-      skills: ["Firebase", "Gradle", "Git", "SonarQube", "Animation", "Prompt engineering", "AI tools"]
+      skills: ["Firebase", "Gradle", "Git", "SonarQube", "Animation", "Agile", "AI tools", "Spec-driven development"]
     }
   ],
 
@@ -1092,10 +1091,8 @@ function renderThemeD(data, container, utils) {
                   Skilled in Cordova hybrid plugin development, complex SDK orchestrations, and complete hardware integrations.
                 </p>
                 <div class="bio-pillar-tags">
-                  <span>Cordova</span>
                   <span>Cordova plugins</span>
                   <span>SDK integration</span>
-                  <span>SDK</span>
                   <span>Biometric</span>
                   <span>Camera</span>
                   <span>Hardware integration</span>
@@ -1113,8 +1110,9 @@ function renderThemeD(data, container, utils) {
                   Experienced in using AI tools like GitHub Copilot, Cursor, and others to improve development speed and code quality.
                 </p>
                 <div class="bio-pillar-tags">
+                  <span>Agile</span>
                   <span>AI tools</span>
-                  <span>Prompt engineering</span>
+                  <span>Spec-driven development</span>
                   <span>Firebase</span>
                   <span>Gradle</span>
                   <span>Git</span>

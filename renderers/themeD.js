@@ -159,10 +159,8 @@ export function renderThemeD(data, container, utils) {
                   Skilled in Cordova hybrid plugin development, complex SDK orchestrations, and complete hardware integrations.
                 </p>
                 <div class="bio-pillar-tags">
-                  <span>Cordova</span>
                   <span>Cordova plugins</span>
                   <span>SDK integration</span>
-                  <span>SDK</span>
                   <span>Biometric</span>
                   <span>Camera</span>
                   <span>Hardware integration</span>
@@ -180,8 +178,9 @@ export function renderThemeD(data, container, utils) {
                   Experienced in using AI tools like GitHub Copilot, Cursor, and others to improve development speed and code quality.
                 </p>
                 <div class="bio-pillar-tags">
+                  <span>Agile</span>
                   <span>AI tools</span>
-                  <span>Prompt engineering</span>
+                  <span>Spec-driven development</span>
                   <span>Firebase</span>
                   <span>Gradle</span>
                   <span>Git</span>
